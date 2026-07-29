@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {
   Box, Card, CardContent, Typography, Button, TextField, Grid,
   IconButton, Select, MenuItem, FormControl, InputLabel, Divider, useTheme,
-  Paper, Switch, FormControlLabel, Tooltip
+  Paper, Switch, FormControlLabel, Tooltip, Avatar
 } from '@mui/material';
 import {
   Add, Delete, Save, ArrowForward, Settings, KeyboardArrowUp,

@@ -13,7 +13,7 @@ import {
   ListAlt, Chat, AdminPanelSettings, People, Business, Category, Timer,
   TrendingUp, LocationOn, Settings, Assessment, Analytics, History,
   ExpandLess, ExpandMore, ChevronLeft, Logout, Person, KeyboardCommandKey,
-  AccountTree, Rule, FactCheck, MenuBook, ViewHeadline, ViewSidebar, Close, ChevronRight, CloudUpload, Download,
+  AccountTree, Rule, FactCheck, MenuBook, ViewHeadline, ViewSidebar, Close, ChevronRight, CloudUpload, Download, Delete,
 } from '@mui/icons-material';
 import { useThemeMode } from '../theme/ThemeContext';
 import { getNavItems } from '../utils/constants';
